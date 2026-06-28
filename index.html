@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+</head>
+<body>
+<button onclick="compute(5)">Run JS Function</button>
+<p id="output"></p>
+
+<script>
+function compute(num, multiplier)
+{
+    if (multiplier === undefined) {
+    multiplier = 3;
+    }
+    document.getElementById("output").innerHTML = num * multiplier;
+}
+</script>
+</body>
+</html>
